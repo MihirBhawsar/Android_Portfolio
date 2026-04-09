@@ -13,7 +13,7 @@ PEM_KEY="/home/ulap323/Downloads/Mihir_ubuntu_laptop_new.pem"       # path to yo
 DOMAIN=$EC2_IP             # your domain, or leave as EC2 IP if no domain
 
 EC2_USER="ec2-user"                   # default for AWS Ubuntu — don't change
-REMOTE_DIR="/var/www/portfolio"
+REMOTE_DIR="/var/www/mihir-portfolio"
 LOCAL_DIR="$(dirname "$0")"
 
 # ── Colour output ──
@@ -36,7 +36,7 @@ fi
 
 # 1. Ensure remote directory exists
 echo -e "${GREEN}[1/5] Creating remote directory...${NC}"
-ssh -i "$PEM_KEY" "${EC2_USER}@${EC2_IP}" "sudo mkdir -p ${REMOTE_DIR}"
+ssh -i "$PEM_KEY" -o IdentitiesOnly=yes "${EC2_USER}@${EC2_IP}" "sudo mkdir -p ${REMOTE_DIR}"
 
 # 2. Copy standard files (no spaces in name)
 echo -e "${GREEN}[2/5] Uploading files...${NC}"
@@ -51,8 +51,8 @@ FILES=(
 
 for FILE in "${FILES[@]}"; do
   if [ -f "${LOCAL_DIR}/${FILE}" ]; then
-    scp -i "$PEM_KEY" "${LOCAL_DIR}/${FILE}" "${EC2_USER}@${EC2_IP}:/tmp/"
-    ssh -i "$PEM_KEY" "${EC2_USER}@${EC2_IP}" "sudo mv \"/tmp/${FILE}\" \"${REMOTE_DIR}/${FILE}\""
+    scp -i "$PEM_KEY" -o IdentitiesOnly=yes "${LOCAL_DIR}/${FILE}" "${EC2_USER}@${EC2_IP}:/tmp/"
+    ssh -i "$PEM_KEY" -o IdentitiesOnly=yes "${EC2_USER}@${EC2_IP}" "sudo mv \"/tmp/${FILE}\" \"${REMOTE_DIR}/${FILE}\""
     echo "  ✓ ${FILE}"
   else
     echo "  ⚠ Skipped (not found): ${FILE}"
@@ -63,8 +63,8 @@ done
 echo -e "${GREEN}[3/5] Uploading profile photo...${NC}"
 PHOTO_SRC="${LOCAL_DIR}/Mihir photo.jpg"
 if [ -f "$PHOTO_SRC" ]; then
-  scp -i "$PEM_KEY" "$PHOTO_SRC" "${EC2_USER}@${EC2_IP}:/tmp/mihir-photo.jpg"
-  ssh -i "$PEM_KEY" "${EC2_USER}@${EC2_IP}" "sudo mv /tmp/mihir-photo.jpg ${REMOTE_DIR}/mihir-photo.jpg"
+  scp -i "$PEM_KEY" -o IdentitiesOnly=yes "$PHOTO_SRC" "${EC2_USER}@${EC2_IP}:/tmp/mihir-photo.jpg"
+  ssh -i "$PEM_KEY" -o IdentitiesOnly=yes "${EC2_USER}@${EC2_IP}" "sudo mv /tmp/mihir-photo.jpg ${REMOTE_DIR}/mihir-photo.jpg"
   echo "  ✓ Mihir photo.jpg → mihir-photo.jpg"
 else
   echo "  ⚠ Profile photo not found — add 'Mihir photo.jpg' to project folder"
@@ -72,19 +72,19 @@ fi
 
 # Copy certificates folder if it exists
 if [ -d "${LOCAL_DIR}/certificates" ]; then
-  scp -i "$PEM_KEY" -r "${LOCAL_DIR}/certificates" "${EC2_USER}@${EC2_IP}:/tmp/"
-  ssh -i "$PEM_KEY" "${EC2_USER}@${EC2_IP}" "sudo mv /tmp/certificates ${REMOTE_DIR}/"
+  scp -i "$PEM_KEY" -o IdentitiesOnly=yes -r "${LOCAL_DIR}/certificates" "${EC2_USER}@${EC2_IP}:/tmp/"
+  ssh -i "$PEM_KEY" -o IdentitiesOnly=yes "${EC2_USER}@${EC2_IP}" "sudo mv /tmp/certificates ${REMOTE_DIR}/"
   echo "  ✓ certificates/"
 fi
 
 # 4. Set permissions
 echo -e "${GREEN}[4/5] Setting permissions...${NC}"
-ssh -i "$PEM_KEY" "${EC2_USER}@${EC2_IP}" \
-  "sudo chown -R www-data:www-data ${REMOTE_DIR} && sudo chmod -R 755 ${REMOTE_DIR}"
+ssh -i "$PEM_KEY" -o IdentitiesOnly=yes "${EC2_USER}@${EC2_IP}" \
+  "sudo chown -R nginx:nginx ${REMOTE_DIR} && sudo chmod -R 755 ${REMOTE_DIR}"
 
 # 5. Install nginx config and reload
 echo -e "${GREEN}[5/5] Configuring Nginx...${NC}"
-ssh -i "$PEM_KEY" "${EC2_USER}@${EC2_IP}" << 'ENDSSH'
+ssh -i "$PEM_KEY" -o IdentitiesOnly=yes "${EC2_USER}@${EC2_IP}" << 'ENDSSH'
   sudo cp /var/www/portfolio/nginx.conf /etc/nginx/sites-available/portfolio
   sudo ln -sf /etc/nginx/sites-available/portfolio /etc/nginx/sites-enabled/portfolio
   # Remove default nginx page
