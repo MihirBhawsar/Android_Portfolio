@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mihir Bhawsar — SDE-2 Android Developer & Python/Django Backend Engineer based in Indore, India. Building apps used by millions." />
+  <meta name="keywords" content="Mihir Bhawsar, Android Developer, Kotlin, Java, Jetpack Compose, Python, Django, Docker, Indore, Systango, SDE-2" />
+  <meta property="og:title" content="Mihir Bhawsar — Android Developer & Backend Engineer" />
+  <meta property="og:description" content="SDE-2 Android Developer at Systango. Building native Android apps & scalable Django backends." />
+  <meta property="og:image" content="Mihir photo.jpg" />
+  <meta property="og:type" content="website" />
+  <title>Mihir Bhawsar — Android Developer</title>
+
+  <!-- Google Fonts: Space Grotesk (display) + Space Mono (code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- AOS scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- SEO & Discovery -->
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Mihir Bhawsar" />
+  <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f5f5f0" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://yourdomain.com/" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mihir Bhawsar",
+    "jobTitle": "Software Development Engineer II",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Systango Technologies",
+      "url": "https://www.systango.com"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Indore",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    },
+    "email": "Mihirbhawsardev@gmail.com",
+    "url": "https://yourdomain.com",
+    "sameAs": [
+      "https://github.com/MihirBhawsar",
+      "https://www.linkedin.com/in/me-mihir-bhawsar-/",
+      "https://leetcode.com/MihirBhawsar",
+      "https://www.geeksforgeeks.org/profile/memihirbe4ss"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip to main content (keyboard / screen-reader navigation) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- =================== NAVBAR =================== -->
+  <nav id="navbar" aria-label="Primary navigation">
+    <div class="nav-container">
+      <a href="#hero" class="logo">&lt;Mihir /&gt;</a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <!-- Sun icon (shown in dark mode to switch to light) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <!-- Moon icon (shown in light mode to switch to dark) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a href="Mihir_Android_Resume.pdf" download class="btn-resume">Download Resume</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+  <!-- =================== HERO =================== -->
+  <section id="hero">
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content">
+      <p class="hero-greeting">
+        <span class="mono">// hello_world.kt</span>
+      </p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Mihir Bhawsar</span>
+      </h1>
+      <h2 class="hero-subtitle">
+        I'm a <span id="typed-text"></span><span class="typed-cursor">|</span>
+      </h2>
+      <p class="hero-tagline">
+        Building Android apps &amp; scalable backends that power millions of users.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <!-- GitHub -->
+        <a href="https://github.com/MihirBhawsar" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub profile (opens in new tab)" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/me-mihir-bhawsar-/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile (opens in new tab)" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <!-- LeetCode -->
+        <a href="https://leetcode.com/MihirBhawsar" target="_blank" rel="noopener noreferrer" title="LeetCode" aria-label="LeetCode profile (opens in new tab)" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+        </a>
+        <!-- GeeksforGeeks -->
+        <a href="https://www.geeksforgeeks.org/profile/memihirbe4ss" target="_blank" rel="noopener noreferrer" title="GeeksforGeeks" aria-label="GeeksforGeeks profile (opens in new tab)" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.45 14.315c-.143.28-.334.532-.565.745-.487.458-1.12.688-1.759.688-.793 0-1.244-.39-2.077-.39-.882 0-1.222.39-2.07.39-.634 0-1.272-.23-1.757-.688a3.13 3.13 0 0 1-.566-.745C11.815 12.66 11.41 11.1 11.4 9.5c-.012-1.064.249-2.015.75-2.77a4.34 4.34 0 0 1 1.049-1.1 2.65 2.65 0 0 1 1.555-.5c.833 0 1.347.33 1.949.33.574 0 .924-.33 1.949-.33a2.65 2.65 0 0 1 1.555.5 4.16 4.16 0 0 1 .98 1.013c-1.387.756-2.323 2.18-2.313 3.847.012 1.665.968 3.117 2.576 3.825zM12 2C6.476 2 2 6.476 2 12s4.476 10 10 10 10-4.476 10-10S17.524 2 12 2zm0 1.5c4.687 0 8.5 3.813 8.5 8.5S16.687 20.5 12 20.5 3.5 16.687 3.5 12 7.313 3.5 12 3.5z"/></svg>
+        </a>
+        <!-- Research Paper -->
+        <a href="http://www.warse.org/IJETER/static/pdf/file/ijeter24972021.pdf" target="_blank" rel="noopener noreferrer" title="Research Paper — IJETER 2021" aria-label="Research paper on IJETER 2021 (opens in new tab)" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </a>
+  </section>
+
+  <!-- =================== ABOUT =================== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label mono">// about_me</span>
+        <h2>Who Am I?</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo" data-aos="fade-right" data-aos-delay="100">
+          <div class="photo-frame">
+            <img src="Mihir photo.jpg" alt="Mihir Bhawsar — Android Developer" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="about-text" data-aos="fade-left" data-aos-delay="150">
+          <p>
+            I'm a <strong>Software Development Engineer (SDE-2)</strong> at
+            <a href="https://www.systango.com" target="_blank" rel="noopener noreferrer" class="inline-link">Systango</a>,
+            Indore — specializing in <span class="accent-green">native Android development</span> and
+            <span class="accent-purple">scalable Python/Django backends</span>.
+          </p>
+          <p>
+            With a <strong>Master's in Computer Science &amp; Engineering</strong> from SGSITS and 4+ years of
+            hands-on experience, I've shipped production apps serving <strong>millions of users</strong> across
+            the UK and globally.
+          </p>
+          <p>
+            I'm also a <strong>published researcher</strong> — my ML/DL weather-forecasting survey was
+            published in IJETER (2021) — and a <strong>GATE-qualified engineer</strong>. When I'm not coding,
+            I'm grinding LeetCode, exploring new places, or playing football.
+          </p>
+          <div class="about-chips">
+            <span class="chip green">GATE Qualified 2019</span>
+            <span class="chip purple">Published Researcher</span>
+            <span class="chip blue">230+ LeetCode</span>
+            <span class="chip green">4+ Years @ Systango</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats row -->
+      <div class="stats-row">
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
+          <span class="stat-num accent-green">3+</span>
+          <span class="stat-label">Apps on Play Store</span>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="80">
+          <span class="stat-num accent-purple">4+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="160">
+          <span class="stat-num accent-green">230+</span>
+          <span class="stat-label">LeetCode Problems</span>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="240">
+          <span class="stat-num accent-purple">1</span>
+          <span class="stat-label">Research Paper</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== EXPERIENCE =================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label mono">// journey</span>
+        <h2>Experience &amp; Education</h2>
+      </div>
+
+      <!-- Tab bar -->
+      <div class="tab-bar" role="tablist" aria-label="Experience and Education" data-aos="fade-up" data-aos-delay="60">
+        <button class="tab-btn active" data-tab="tab-work" id="tab-work-btn" role="tab" type="button" aria-selected="true" aria-controls="tab-work">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          Work Experience
+        </button>
+        <button class="tab-btn" data-tab="tab-edu" id="tab-edu-btn" role="tab" type="button" aria-selected="false" aria-controls="tab-edu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Education
+        </button>
+      </div>
+
+      <!-- ── Work Tab ── -->
+      <div class="tab-pane active" id="tab-work" role="tabpanel" aria-labelledby="tab-work-btn" tabindex="0">
+        <div class="timeline">
+
+          <!-- SDE-2 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="0">
+            <div class="timeline-dot tl-sde2"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role-row">
+                    <h3 class="timeline-role">Android Developer</h3>
+                    <span class="tl-badge badge-sde2">SDE-2</span>
+                  </div>
+                  <p class="timeline-company">
+                    <a href="https://www.systango.com" target="_blank" rel="noopener noreferrer">Systango Technologies</a>
+                    &nbsp;·&nbsp; Indore, MP
+                  </p>
+                </div>
+                <span class="timeline-date">Apr 2024 — Present</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Took ownership of <strong>Blue Light Card</strong> — UK's most-downloaded discount app with <strong>3.7M+ installs &amp; 4.7 ★</strong> — driving architecture decisions across Jetpack Compose + MVVM + Koin DI.</li>
+                <li>Continued advancing <strong>Fret Zealot's</strong> IoT pipeline: refined the BLE firmware sync and real-time JSON-to-LED rendering path for the smart guitar fretboard.</li>
+                <li>Led code reviews, mentored junior devs, and defined team-wide standards for unit testing (JUnit/Espresso) and Agile delivery.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag tag-android">Kotlin</span>
+                <span class="tag tag-android">Jetpack Compose</span>
+                <span class="tag tag-android">MVVM</span>
+                <span class="tag tag-android">Koin DI</span>
+                <span class="tag tag-android">Retrofit</span>
+                <span class="tag tag-android">Nav Graph</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SDE-1 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline-dot tl-sde1"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role-row">
+                    <h3 class="timeline-role">Android Developer</h3>
+                    <span class="tl-badge badge-sde1">SDE-1</span>
+                  </div>
+                  <p class="timeline-company">
+                    <a href="https://www.systango.com" target="_blank" rel="noopener noreferrer">Systango Technologies</a>
+                    &nbsp;·&nbsp; Indore, MP
+                  </p>
+                </div>
+                <span class="timeline-date">Apr 2022 — Mar 2024</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Promoted after 6 months; joined the <strong>Fret Zealot</strong> team — engineered firmware OTA updates over BLE and the video + LED sync pipeline that makes guitar learning <strong>5× faster</strong>.</li>
+                <li>Added voice/video call flows, media upload, and offline message persistence to <strong>Textico</strong>, while sharpening expertise in REST API integration and Android Networking.</li>
+                <li>Adopted Agile/SDLC practices, deepened proficiency in Kotlin and clean architecture patterns across both projects simultaneously.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag tag-android">Kotlin</span>
+                <span class="tag tag-android">Java</span>
+                <span class="tag tag-android">Bluetooth BLE</span>
+                <span class="tag tag-android">Room DB</span>
+                <span class="tag tag-android">SQLite</span>
+                <span class="tag tag-android">Retrofit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intern -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="160">
+            <div class="timeline-dot tl-intern"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role-row">
+                    <h3 class="timeline-role">Android Developer</h3>
+                    <span class="tl-badge badge-intern">Intern</span>
+                  </div>
+                  <p class="timeline-company">
+                    <a href="https://www.systango.com" target="_blank" rel="noopener noreferrer">Systango Technologies</a>
+                    &nbsp;·&nbsp; Indore, MP
+                  </p>
+                </div>
+                <span class="timeline-date">Sep 2021 — Mar 2022</span>
+              </div>
+              <ul class="timeline-points">
+                <li>First industry role — onboarded directly onto <strong>Textico</strong>, a live production app. Built real-time chat, photo/video sharing, and REST API integration from the ground up in Java.</li>
+                <li>Adapted quickly to a professional codebase, code-review culture, and sprint-based Agile workflow within the first weeks.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag tag-android">Java</span>
+                <span class="tag tag-android">Android</span>
+                <span class="tag tag-android">MVC</span>
+                <span class="tag tag-android">Retrofit</span>
+                <span class="tag tag-android">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /tab-work -->
+
+      <!-- ── Education Tab ── -->
+      <div class="tab-pane" id="tab-edu" role="tabpanel" aria-labelledby="tab-edu-btn" tabindex="0">
+        <div class="timeline">
+
+          <!-- M.E. -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="0">
+            <div class="timeline-dot tl-pg"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role-row">
+                    <h3 class="timeline-role">Master of Engineering — CSE</h3>
+                    <span class="tl-badge badge-pg">M.E.</span>
+                  </div>
+                  <p class="timeline-company">
+                    <a href="https://www.sgsits.ac.in" target="_blank" rel="noopener noreferrer">SGSITS</a>
+                    &nbsp;·&nbsp; Indore, MP
+                  </p>
+                </div>
+                <span class="timeline-date">Jul 2019 — Jan 2022</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Specialised in Machine Learning &amp; Deep Learning. Published a research survey in <strong>IJETER (Vol. 9, July 2021)</strong> on ML/DL-based weather forecasting — cited in subsequent academic works.</li>
+                <li>Qualified <strong>GATE 2019</strong> — Graduate Aptitude Test in Engineering, a highly competitive all-India exam for engineering graduates.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- B.E. -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline-dot tl-ug"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role-row">
+                    <h3 class="timeline-role">Bachelor of Engineering — IT</h3>
+                    <span class="tl-badge badge-ug">B.E.</span>
+                  </div>
+                  <p class="timeline-company">
+                    <a href="https://www.svits.ac.in" target="_blank" rel="noopener noreferrer">SVITS</a>
+                    &nbsp;·&nbsp; Indore, MP
+                  </p>
+                </div>
+                <span class="timeline-date">Aug 2015 — Jul 2019</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Built a strong foundation in algorithms, data structures, OOP, databases, and software engineering principles — the groundwork for a career in Android and backend development.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- School toggle trigger -->
+          <div class="school-toggle-row" data-aos="fade-up" data-aos-delay="120">
+            <button class="school-toggle" id="schoolToggle" type="button" aria-expanded="false" aria-controls="schoolEntries">
+              <span>+ Show school history</span>
+            </button>
+          </div>
+
+          <!-- School entries (hidden by default) -->
+          <div class="school-entries" id="schoolEntries">
+
+            <!-- 12th -->
+            <div class="timeline-item">
+              <div class="timeline-dot tl-school"></div>
+              <div class="timeline-card tl-card-school">
+                <div class="timeline-head">
+                  <div>
+                    <div class="timeline-role-row">
+                      <h3 class="timeline-role">Senior Secondary — PCM</h3>
+                      <span class="tl-badge badge-school">Class 12</span>
+                    </div>
+                    <p class="timeline-company">Saraswati Vidya Mandir, Pithampur</p>
+                  </div>
+                  <span class="timeline-date">Completed 2015</span>
+                </div>
+                <p class="tl-school-note">Science stream · Physics, Chemistry &amp; Mathematics</p>
+              </div>
+            </div>
+
+            <!-- 10th -->
+            <div class="timeline-item" style="padding-bottom:0">
+              <div class="timeline-dot tl-school"></div>
+              <div class="timeline-card tl-card-school">
+                <div class="timeline-head">
+                  <div>
+                    <div class="timeline-role-row">
+                      <h3 class="timeline-role">High School Certificate</h3>
+                      <span class="tl-badge badge-school">Class 10</span>
+                    </div>
+                    <p class="timeline-company">Saraswati Vidya Mandir, Pithampur</p>
+                  </div>
+                  <span class="timeline-date">Completed 2013</span>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /school-entries -->
+
+        </div>
+      </div><!-- /tab-edu -->
+
+    </div>
+  </section>
+
+  <!-- =================== SKILLS =================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label mono">// tech_stack</span>
+        <h2>Skills &amp; Technologies</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Android -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="0">
+          <div class="skill-group-header">
+            <div class="skill-group-icon android-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.341a.5.5 0 0 1-.5.5H6.977a.5.5 0 0 1-.5-.5V9a5.023 5.023 0 0 1 5.023-5.023A5.023 5.023 0 0 1 16.523 9zM7.75 2.2l-1.1-1.905a.25.25 0 0 0-.433.25l1.113 1.928A6.5 6.5 0 0 0 5.5 7h13a6.5 6.5 0 0 0-1.83-4.527l1.113-1.928a.25.25 0 0 0-.433-.25zm2.5 3.55a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5zm4 0a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5zM3 10a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1zm18 0a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1zM8 19v2.5a1 1 0 0 0 2 0V19zm6 0v2.5a1 1 0 0 0 2 0V19z"/></svg>
+            </div>
+            <h3>Android Development</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info"><span>Kotlin</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-android" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Java</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-android" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Jetpack Compose</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-android" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>MVVM / Clean Architecture</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-android" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Room DB / Retrofit</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-android" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Android SDK</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-android" data-width="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Python Backend -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-group-header">
+            <div class="skill-group-icon python-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14.31.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.83l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.23l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05L0 11.97l.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.24l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05 1.07.13zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.2-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg>
+            </div>
+            <h3>Python Backend</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info"><span>Python</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-python" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Django</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-python" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Django REST Framework</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-python" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>PostgreSQL</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-python" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Celery / Redis</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-python" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>WebSockets / Channels</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-python" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DevOps & Tools -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-group-header">
+            <div class="skill-group-icon devops-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>DevOps &amp; Tools</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info"><span>Docker / Docker Compose</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-devops" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Git / GitHub</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-devops" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Linux</span><span class="skill-pct">72%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-devops" data-width="72"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Nginx</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-devops" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>AWS / EC2</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-devops" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Postman / REST APIs</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill fill-devops" data-width="88"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== PROJECTS =================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label mono">// my_work</span>
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Blue Light Card -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="card-accent android-accent-bar"></div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Blue Light Card</h3>
+              <span class="badge badge-android">Android</span>
+            </div>
+            <p class="card-desc">
+              UK's largest discount platform for frontline workers. Architected category-based search, virtual card integration,
+              and location-aware "Near Me" discounts using Jetpack Compose + Koin DI with clean MVVM.
+              <strong>3.7M+ downloads · 4.7 ★ · NHS, armed forces &amp; emergency services.</strong>
+            </p>
+            <div class="tech-tags">
+              <span class="tag tag-android">Kotlin</span>
+              <span class="tag tag-android">Jetpack Compose</span>
+              <span class="tag tag-android">Retrofit</span>
+              <span class="tag tag-android">Koin</span>
+              <span class="tag tag-android">Nav Graph</span>
+              <span class="tag tag-android">WebView</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://play.google.com/store/apps/details?id=com.bluelightcard.user" target="_blank" rel="noopener noreferrer" class="card-btn btn-play">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 22v-20l18 10-18 10z"/></svg>
+              Play Store
+            </a>
+          </div>
+        </div>
+
+        <!-- Fret Zealot -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="card-accent android-accent-bar"></div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Fret Zealot</h3>
+              <span class="badge badge-android">Android · IoT</span>
+            </div>
+            <p class="card-desc">
+              IoT Android app syncing real-time JSON data over <strong>Bluetooth BLE</strong> to a physical LED fretboard —
+              lights up finger positions in sync with video lessons. Implemented firmware OTA updates,
+              SQLite-backed lesson state, and video playback pipeline. Teaches guitar <strong>5× faster</strong>.
+            </p>
+            <div class="tech-tags">
+              <span class="tag tag-android">Kotlin</span>
+              <span class="tag tag-android">Java</span>
+              <span class="tag tag-android">MVVM</span>
+              <span class="tag tag-android">Bluetooth BLE</span>
+              <span class="tag tag-android">SQLite</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://play.google.com/store/apps/details?id=com.fretzealot" target="_blank" rel="noopener noreferrer" class="card-btn btn-play">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 22v-20l18 10-18 10z"/></svg>
+              Play Store
+            </a>
+          </div>
+        </div>
+
+        <!-- ConnectHub Backend -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="card-accent python-accent-bar"></div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>ConnectHub Backend</h3>
+              <span class="badge badge-python">Django · Docker</span>
+            </div>
+            <p class="card-desc">
+              Full-stack social network API built for scale. <strong>JWT auth</strong> with refresh/blacklist, <strong>WebSocket</strong>
+              real-time notifications, <strong>cursor-based Redis feed</strong> (no offset pagination), AWS S3 media uploads,
+              Celery auto-expiring Stories, PostgreSQL full-text search, rate limiting, and full CI/CD pipeline.
+            </p>
+            <div class="tech-tags">
+              <span class="tag tag-python">Python</span>
+              <span class="tag tag-python">Django</span>
+              <span class="tag tag-python">DRF</span>
+              <span class="tag tag-python">PostgreSQL</span>
+              <span class="tag tag-python">Redis</span>
+              <span class="tag tag-python">Celery</span>
+              <span class="tag tag-python">Docker</span>
+              <span class="tag tag-python">AWS S3</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/MihirBhawsar/connecthub-backend" target="_blank" rel="noopener noreferrer" class="card-btn btn-github">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Recipe App API -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="card-accent python-accent-bar"></div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Recipe App API</h3>
+              <span class="badge badge-python">Django · Docker</span>
+            </div>
+            <p class="card-desc">
+              Fully containerized REST API with <strong>separate dev &amp; prod Docker Compose</strong> stacks, Nginx reverse proxy,
+              environment-based config, and automated test + build pipeline via GitHub Actions —
+              deployable to any cloud with a single command.
+            </p>
+            <div class="tech-tags">
+              <span class="tag tag-python">Python</span>
+              <span class="tag tag-python">Django</span>
+              <span class="tag tag-python">DRF</span>
+              <span class="tag tag-python">Docker</span>
+              <span class="tag tag-python">GitHub Actions</span>
+              <span class="tag tag-python">Nginx</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/MihirBhawsar/recipe-app-api" target="_blank" rel="noopener noreferrer" class="card-btn btn-github">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Textico -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="card-accent android-accent-bar"></div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Textico</h3>
+              <span class="badge badge-android">Android</span>
+            </div>
+            <p class="card-desc">
+              End-to-end communication platform with <strong>real-time text, voice &amp; video calls</strong> and
+              media sharing. Built offline-first with <strong>Room DB</strong> for message persistence,
+              Retrofit for RESTful APIs, and Android Networking — serving <strong>500K+ users</strong>.
+            </p>
+            <div class="tech-tags">
+              <span class="tag tag-android">Java</span>
+              <span class="tag tag-android">Android</span>
+              <span class="tag tag-android">Room DB</span>
+              <span class="tag tag-android">Retrofit</span>
+              <span class="tag tag-android">REST APIs</span>
+              <span class="tag tag-android">MVC</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://play.google.com/store/apps/details?id=com.tfonia.backend" target="_blank" rel="noopener noreferrer" class="card-btn btn-play">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 22v-20l18 10-18 10z"/></svg>
+              Play Store
+            </a>
+          </div>
+        </div>
+
+        <!-- Research Paper -->
+        <div class="project-card research-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="card-accent research-accent-bar"></div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Research Paper</h3>
+              <span class="badge badge-research">ML · Published 2021</span>
+            </div>
+            <p class="card-desc">
+              <em>"A Survey of Weather Forecasting based on Machine Learning and Deep Learning Techniques"</em>
+              — Published in <strong>IJETER Vol. 9, No. 7</strong> (July 2021) by WARSE.
+              Co-authored with V. Tewari &amp; P. Khare. Cited in multiple subsequent ML weather research works.
+            </p>
+            <div class="tech-tags">
+              <span class="tag tag-research">Machine Learning</span>
+              <span class="tag tag-research">Deep Learning</span>
+              <span class="tag tag-research">Weather Forecasting</span>
+              <span class="tag tag-research">Survey Paper</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="http://www.warse.org/IJETER/static/pdf/file/ijeter24972021.pdf" target="_blank" rel="noopener noreferrer" class="card-btn btn-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Read Paper
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CERTIFICATES =================== -->
+  <section id="certificates">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label mono">// credentials</span>
+        <h2>Certificates &amp; Achievements</h2>
+      </div>
+
+      <div class="certs-grid">
+
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="0">
+          <div class="cert-org-badge linkedin-badge">LinkedIn Learning</div>
+          <h3 class="cert-title">Android Compose with Kotlin</h3>
+          <p class="cert-meta">February 2026 &middot; 3h 19min</p>
+          <p class="cert-skills">Android · Kotlin · Android Development</p>
+          <a href="https://www.linkedin.com/learning/certificates/718f046bedfa21eb26faec35dcb91c7b6c9a2f67a3d7bfbe97bf88a5124ece45"
+             target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+        </div>
+
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="80">
+          <div class="cert-org-badge udemy-badge">Udemy</div>
+          <h3 class="cert-title">Build a Backend REST API with Python &amp; Django — Advanced</h3>
+          <p class="cert-meta">March 2026 &middot; 15 hours</p>
+          <p class="cert-skills">Python · Django · REST API · Docker</p>
+          <a href="https://ude.my/UC-31b95ad4-93e6-4190-a049-a6becacaaf54"
+             target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+        </div>
+
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="160">
+          <div class="cert-org-badge anthropic-badge">Anthropic</div>
+          <h3 class="cert-title">Claude Code in Action</h3>
+          <p class="cert-meta">March 2026</p>
+          <p class="cert-skills">AI Tools · Claude · Prompt Engineering</p>
+          <a href="https://verify.skilljar.com/c/ayji6t444hqh"
+             target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+        </div>
+
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="240">
+          <div class="cert-org-badge anthropic-badge">Anthropic</div>
+          <h3 class="cert-title">Claude 101</h3>
+          <p class="cert-meta">2026</p>
+          <p class="cert-skills">AI · Claude · Large Language Models</p>
+          <span class="cert-link static">Certificate on File ✓</span>
+        </div>
+
+        <div class="cert-card cert-achievement" data-aos="flip-left" data-aos-delay="320">
+          <div class="cert-org-badge gate-badge">GATE 2019</div>
+          <h3 class="cert-title">GATE Qualified — Computer Science &amp; Engineering</h3>
+          <p class="cert-meta">February 2019</p>
+          <p class="cert-skills">Graduate Aptitude Test in Engineering · All-India Exam</p>
+          <span class="cert-link static achievement-badge">Qualified ✓</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CONTACT =================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label mono">// get_in_touch</span>
+        <h2>Let's Build Something</h2>
+        <p class="section-desc">
+          Have a project in mind or want to discuss opportunities? Let's talk.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="contact-form-wrapper" data-aos="fade-right" data-aos-delay="100">
+          <!-- Replace the Formspree action URL with your actual endpoint from formspree.io -->
+          <form action="https://formspree.io/f/mqegjyad" method="POST" class="contact-form" id="contactForm" aria-label="Contact form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your Name" required autocomplete="name" aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="your@email.com" required autocomplete="email" aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project..." required aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              Send Message
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Info -->
+        <div class="contact-info" data-aos="fade-left" data-aos-delay="150">
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:Mihirbhawsardev@gmail.com" class="contact-value">Mihirbhawsardev@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Indore, Madhya Pradesh, India</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Current Role</span>
+            <span class="contact-value">SDE-2 Android Developer @ Systango</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Phone</span>
+            <a href="tel:+919009540910" class="contact-value">+91-9009540910</a>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/MihirBhawsar" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+            <a href="https://www.linkedin.com/in/me-mihir-bhawsar-/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+            <a href="https://leetcode.com/MihirBhawsar" target="_blank" rel="noopener noreferrer" class="social-pill">LeetCode</a>
+            <a href="https://www.geeksforgeeks.org/profile/memihirbe4ss" target="_blank" rel="noopener noreferrer" class="social-pill">GFG</a>
+          </div>
+
+          <blockquote class="contact-quote">
+            "I specialize in high-performance Android apps and scalable backends. Let's turn your idea into a product."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main><!-- /main -->
+
+  <!-- =================== FOOTER =================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">&lt;Mihir /&gt;</span>
+        <p class="footer-copy">© 2026 Mihir Bhawsar &middot; Built with ❤️ &middot; Indore, India</p>
+        <div class="footer-links">
+          <a href="https://github.com/MihirBhawsar" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/me-mihir-bhawsar-/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://leetcode.com/MihirBhawsar" target="_blank" rel="noopener noreferrer">LeetCode</a>
+          <a href="http://www.warse.org/IJETER/static/pdf/file/ijeter24972021.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js" defer></script>
+  <!-- Main script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
